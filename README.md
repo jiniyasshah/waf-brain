@@ -105,13 +105,6 @@ The model distinguishes between **system commands** and **domains / usernames**.
 
 ---
 
-## 🛠️ Configuration
-
-You can adjust **Hard Negative generation** in `generate_payload_data.py` inside the `generate_hard_negative()` function to add more business-specific logic  
-(e.g., company names, product names, or domains that look like attacks but are legitimate).
-
----
-
 ## 📄 License
 
 MIT License
